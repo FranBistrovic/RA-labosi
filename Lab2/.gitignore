@@ -1,0 +1,9 @@
+.vs/
+x64/
+Debug/
+Release/
+vcpkg_installed/
+*.user
+Lab2 – kopija.cpp
+ideas.txt
+programFlow.txt

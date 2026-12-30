@@ -1,0 +1,12 @@
+# Unity privremene datoteke
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]serSettings/
+
+# Datoteke koje editor sam generira
+.vs/
+*.csproj
+*.sln
+*.slnx
